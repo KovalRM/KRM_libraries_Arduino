@@ -1,0 +1,56 @@
+#######################################
+# Syntax Coloring Map for KRM Library
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+KRMTask             KEYWORD1
+KRMTaskManager      KEYWORD1
+KRMEncoder          KEYWORD1
+
+#######################################
+# Functions (KEYWORD2)
+#######################################
+
+Fmap                KEYWORD2
+Smap                KEYWORD2
+SFmap               KEYWORD2
+
+Accelerator         KEYWORD2
+Control             KEYWORD2
+
+LeftPower           KEYWORD2
+RightPower          KEYWORD2
+LeftStop            KEYWORD2
+RightStop           KEYWORD2
+LeftReverse         KEYWORD2
+RightReverse        KEYWORD2
+
+begin               KEYWORD2
+attachINT           KEYWORD2
+detachINT           KEYWORD2
+attachPCINT328      KEYWORD2
+attachPCINT2560     KEYWORD2
+attachESP32         KEYWORD2
+
+getPosition         KEYWORD2
+setPosition         KEYWORD2
+reset               KEYWORD2
+
+setInterval         KEYWORD2
+getInterval         KEYWORD2
+pause               KEYWORD2
+resume              KEYWORD2
+isPaused            KEYWORD2
+restart             KEYWORD2
+runNow              KEYWORD2
+runIfReady          KEYWORD2
+tick                KEYWORD2
+
+#######################################
+# Constants / Literals (LITERAL1)
+#######################################
+
+MAX_TASKS           LITERAL1
