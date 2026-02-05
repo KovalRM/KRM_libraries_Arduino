@@ -7,13 +7,13 @@
 Бібліотека об’єднує власні функції та логіку керування, які часто використовуються в робототехніці, зокрема для роботи з джойстиками, двигунами, драйверами моторів та керування рухом.
 
 ## 🔧 Основний функціонал
- • Розширені аналоги map(): Fmap (float), Smap (safe/clamped для long), SFmap (float + clamp)
- • Танкова логіка керування (tank drive mix) визначення потужності/напрямку/стопу для лівого та правого двигунів
- • Планувальник задач на millis() (без delay)
- • Інкрементальний енкодер A/B: KRMEncoder з підтримкою:
- - attachInterrupt (INT)
- - PCINT для AVR (ATmega328P / ATmega2560)
- - ESP32 interrupts
+• Розширені аналоги map(): Fmap (float), Smap (safe/clamped для long), SFmap (float + clamp)
+
+• Танкова логіка керування (tank drive mix) визначення потужності/напрямку/стопу для лівого та правого двигунів
+
+• Планувальник задач на millis() (без delay)
+
+• Інкрементальний енкодер A/B: KRMEncoder з підтримкою: - attachInterrupt (INT) - PCINT для AVR (ATmega328P / ATmega2560) - ESP32 interrupts
 
 ## 👨‍💻 Автор
 
@@ -34,17 +34,17 @@
 The library brings together custom utility functions and control logic that are commonly used in robotics, particularly for working with joysticks, motors, motor drivers, and motion control.
 
 ## 🔧 Core Features
-- Extended alternatives to `map()`:
-  - `Fmap` (float mapping)
-  - `Smap` (safe / clamped mapping for `long`)
-  - `SFmap` (float mapping with output clamping)
-- Tank drive control logic (tank drive mix):
-  - calculation of power, direction, and stop state for left and right motors
-- `millis()`-based task scheduler (no `delay()`)
-- Incremental A/B encoder support via `KRMEncoder`, including:
+• Extended alternatives to `map()`: `Fmap` (float), `Smap` (safe / clamped for `long`), `SFmap` (float + clamp)
+
+• Tank drive control logic (tank drive mix): calculation of power, direction, and stop state for the left and right motors
+
+• `millis()`-based task scheduler (no `delay()`)
+
+• Incremental A/B encoder: `KRMEncoder` with support for:
   - `attachInterrupt` (INT)
   - PCINT for AVR (`ATmega328P` / `ATmega2560`)
   - ESP32 interrupts
+
 
 ## 👨‍💻 Author
 
